@@ -1,0 +1,7 @@
+# robots.txt · egfconnect
+# Permite que Google y el resto de buscadores rastreen toda la web.
+User-agent: *
+Allow: /
+
+# Mapa del sitio (cambia el dominio por el tuyo real cuando lo publiques)
+Sitemap: https://www.egfconnect.es/sitemap.xml

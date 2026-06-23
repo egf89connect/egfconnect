@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño Web y Branding en Tarragona · egfconnect</title>
+  <meta name="description" content="Diseño web, branding y posicionamiento en Google Maps para negocios y comercios de Tarragona. Conectamos tu negocio local con el mundo digital. Pide presupuesto sin compromiso.">
+  <meta name="theme-color" content="#0E2F56">
+  <meta name="author" content="egfconnect">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="keywords" content="diseño web, branding local, posicionamiento Google Maps, mantenimiento web, sistema de citas online, web para negocios locales, pymes, comercios">
+
+  <!-- SEO local: zona (edítalo en lib/manifest.js > seo) -->
+  <meta name="geo.region" content="ES-T">
+  <meta name="geo.placename" content="Tarragona">
+
+  <!-- Canónica (el JS la actualiza con tu dominio de lib/manifest.js) -->
+  <link rel="canonical" href="https://www.egfconnect.es/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="egfconnect">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://www.egfconnect.es/">
+  <meta property="og:title" content="Diseño Web y Branding en Tarragona · egfconnect">
+  <meta property="og:description" content="Diseño web, branding y posicionamiento en Google Maps para negocios y comercios de Tarragona.">
+  <meta property="og:image" content="assets/img/logo-egfconnect.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diseño Web y Branding en Tarragona · egfconnect">
+  <meta name="twitter:description" content="Diseño web, branding y posicionamiento en Google Maps para negocios de Tarragona.">
+  <meta name="twitter:image" content="assets/img/logo-egfconnect.png">
+
+  <!-- Datos estructurados (LocalBusiness + FAQ + WebSite) se inyectan desde js/main.js -->
+
+  <link rel="icon" type="image/png" href="assets/img/logo-egfconnect-sin-fondo.png">
+
+  <!-- Tipografías: Montserrat (títulos) + Inter (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos del sitio -->
+  <link rel="stylesheet" href="css/styles.css?v=20260618">
+</head>
+<body>
+
+  <!-- ====================================================================
+       SPLASH DE ENTRADA
+       ==================================================================== -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash__inner">
+      <div class="splash__siglas" id="splashSiglas">egf<span>connect</span></div>
+      <div class="splash__bar"><span class="splash__bar-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- Cursor personalizado (se oculta solo en dispositivos táctiles) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Capa de grano técnico sobre el fondo -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       CABECERA
+       ==================================================================== -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#inicio" class="brand" data-cursor="arriba" aria-label="egfconnect, inicio">
+        <img src="assets/img/logo-egfconnect-sin-fondo.png" alt="egfconnect" class="brand__logo">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#valor" class="nav__link" data-cursor="ver">Por qué</a>
+        <a href="#servicios" class="nav__link" data-cursor="ver">Servicios</a>
+        <a href="#proceso" class="nav__link" data-cursor="ver">Proceso</a>
+        <a href="#portafolio" class="nav__link" data-cursor="ver">Trabajos</a>
+        <a href="#faq" class="nav__link" data-cursor="ver">FAQ</a>
+        <a href="#contacto" class="nav__cta" data-cursor="conectar">Contactar</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ==================================================================
+         HERO
+         ================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--ring shape--1"></span>
+        <span class="shape shape--dot shape--2"></span>
+        <span class="shape shape--blob shape--3"></span>
+        <span class="shape shape--ring shape--4"></span>
+        <span class="shape shape--dot shape--5"></span>
+      </div>
+      <img src="assets/img/logo-egfconnect-sin-fondo.png" alt="" class="hero__logo" aria-hidden="true">
+      <div class="container hero__inner">
+        <p class="hero__kicker reveal" id="heroKicker">Diseño Web Profesional · Branding Digital</p>
+        <h1 class="hero__title reveal" id="heroTitle">
+          <span class="hero__line">Llevamos tu negocio</span>
+          <span class="hero__line hero__line--offset">al siguiente nivel.</span>
+        </h1>
+        <p class="hero__subtitle reveal" id="heroSubtitle">
+          Creamos webs claras y atractivas, una marca que se recuerda y la visibilidad
+          para que tus clientes te encuentren. Sin tecnicismos, sin complicaciones.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#contacto" class="btn btn--primary" id="heroCtaPrimary" data-cursor="conectar">Pedir Presupuesto</a>
+          <a href="#portafolio" class="btn btn--ghost" id="heroCtaSecondary" data-cursor="ver">Ver Trabajos</a>
+        </div>
+      </div>
+      <a href="#valor" class="hero__scroll" aria-label="Bajar" data-cursor="ver">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ==================================================================
+         MARQUEE CORPORATIVO
+         ================================================================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ==================================================================
+         01 · PROPUESTA DE VALOR
+         ================================================================== -->
+    <section class="valor section" id="valor">
+      <span class="section__watermark" aria-hidden="true">01</span>
+      <div class="container valor__grid">
+        <div class="valor__text">
+          <p class="section__eyebrow reveal">La propuesta</p>
+          <h2 class="section__title reveal" id="valorTitle">¿Por qué tu negocio necesita una web hoy en día?</h2>
+          <div class="valor__copy" id="valorCopy"></div>
+          <ul class="valor__bullets" id="valorBullets"></ul>
+        </div>
+        <div class="valor__media reveal" aria-hidden="true">
+          <div class="collage">
+            <div class="collage__screen collage__screen--laptop">
+              <div class="mockup mockup--browser">
+                <div class="mockup__bar"><i></i><i></i><i></i></div>
+                <div class="mockup__body">
+                  <div class="mockup__hero"></div>
+                  <div class="mockup__row"></div>
+                  <div class="mockup__row short"></div>
+                  <div class="mockup__cards"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="collage__screen collage__screen--phone">
+              <div class="mockup mockup--phone">
+                <div class="mockup__notch"></div>
+                <div class="mockup__body">
+                  <div class="mockup__hero sm"></div>
+                  <div class="mockup__row"></div>
+                  <div class="mockup__btn"></div>
+                </div>
+              </div>
+            </div>
+            <span class="collage__dot collage__dot--cyan" aria-hidden="true"></span>
+            <span class="collage__dot collage__dot--navy" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         02 · SERVICIOS (rejilla legible)
+         ================================================================== -->
+    <section class="services section" id="servicios">
+      <span class="section__watermark" aria-hidden="true">02</span>
+      <div class="container">
+        <p class="section__eyebrow reveal">Nuestros servicios</p>
+        <h2 class="section__title section__title--wide reveal">Todo lo que tu negocio necesita para destacar</h2>
+
+        <div class="services__grid" id="servicesGrid">
+          <!-- Tarjetas generadas desde lib/manifest.js -->
+        </div>
+
+        <!-- Pack Todo en Uno -->
+        <div class="pack reveal" id="packBlock">
+          <!-- Generado desde lib/manifest.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         03 · PROCESO
+         ================================================================== -->
+    <section class="process section" id="proceso">
+      <span class="section__watermark" aria-hidden="true">03</span>
+      <div class="container">
+        <p class="section__eyebrow reveal">Cómo trabajamos</p>
+        <h2 class="section__title reveal">Un proceso simple, claro y sin sorpresas</h2>
+        <div class="process__grid" id="processGrid">
+          <!-- Fases generadas desde lib/manifest.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         04 · PORTAFOLIO
+         ================================================================== -->
+    <section class="portfolio section" id="portafolio">
+      <span class="section__watermark" aria-hidden="true">04</span>
+      <div class="container">
+        <p class="section__eyebrow reveal">Ejemplos y estilo</p>
+        <h2 class="section__title reveal">Así de bien puede verse tu negocio</h2>
+        <p class="portfolio__note reveal">Estas son imágenes de muestra para que conozcas nuestro estilo y el tipo de proyectos que hacemos. Aquí irán tus trabajos reales muy pronto.</p>
+      </div>
+      <div class="portfolio__rails" id="portfolioRails" aria-hidden="true">
+        <!-- Carriles generados desde lib/manifest.js -->
+      </div>
+      <div class="container portfolio__cta">
+        <a href="#contacto" class="btn btn--primary" data-cursor="conectar">Quiero algo así para mi negocio</a>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         05 · FAQ
+         ================================================================== -->
+    <section class="faq section" id="faq">
+      <span class="section__watermark" aria-hidden="true">05</span>
+      <span class="deco-blob deco-blob--a" aria-hidden="true"></span>
+      <div class="container faq__inner">
+        <div class="faq__head">
+          <p class="section__eyebrow reveal">Resolvemos tus dudas</p>
+          <h2 class="section__title reveal">Preguntas frecuentes</h2>
+          <p class="faq__lead reveal">¿Te ronda alguna pregunta? Aquí van las más habituales. Si no encuentras la tuya, escríbenos y te respondemos encantados.</p>
+          <a href="#contacto" class="btn btn--primary faq__cta reveal" data-cursor="conectar">Tengo otra pregunta</a>
+        </div>
+        <div class="faq__list" id="faqList">
+          <!-- Generado desde lib/manifest.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         06 · CONTACTO
+         ================================================================== -->
+    <section class="contact section" id="contacto">
+      <span class="section__watermark" aria-hidden="true">06</span>
+      <div class="container contact__grid">
+        <div class="contact__aside">
+          <p class="section__eyebrow reveal">Hablemos</p>
+          <h2 class="section__title reveal">¿Pedimos tu presupuesto?</h2>
+          <p class="contact__lead reveal">Cuéntanos qué necesitas y te respondemos con una propuesta clara, sin compromiso y sin letra pequeña.</p>
+          <ul class="contact__info reveal" id="contactInfo"></ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <label class="field">
+            <span class="field__num">01</span>
+            <span class="field__label">Nombre</span>
+            <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre">
+          </label>
+          <label class="field">
+            <span class="field__num">02</span>
+            <span class="field__label">Correo de empresa</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="nombre@tunegocio.com">
+          </label>
+          <label class="field">
+            <span class="field__num">03</span>
+            <span class="field__label">¿Qué servicio necesitas?</span>
+            <select name="servicio" id="formServicio" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field__num">04</span>
+            <span class="field__label">Cuéntanos sobre tu negocio</span>
+            <textarea name="mensaje" rows="4" required placeholder="A qué te dedicas, qué te gustaría conseguir..."></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--block" data-cursor="conectar">Enviar solicitud</button>
+          <p class="contact__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__bgword" aria-hidden="true">egfconnect</div>
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <img src="assets/img/logo-egfconnect-sin-fondo.png" alt="egfconnect" class="footer__logo">
+        <p class="footer__slogan" id="footerSlogan">Conectamos tu negocio local con el mundo digital.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Navegación</h3>
+        <a href="#valor" class="footer__link" data-cursor="ver">Por qué</a>
+        <a href="#servicios" class="footer__link" data-cursor="ver">Servicios</a>
+        <a href="#proceso" class="footer__link" data-cursor="ver">Proceso</a>
+        <a href="#portafolio" class="footer__link" data-cursor="ver">Trabajos</a>
+        <a href="#faq" class="footer__link" data-cursor="ver">FAQ</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Legal</h3>
+        <a href="#" class="footer__link" id="legalAviso" data-cursor="ver">Aviso legal</a>
+        <a href="#" class="footer__link" id="legalPrivacidad" data-cursor="ver">Privacidad</a>
+        <a href="#" class="footer__link" id="legalCookies" data-cursor="ver">Cookies</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Contacto</h3>
+        <a href="#" class="footer__link" id="footerEmail" data-cursor="conectar">email</a>
+        <a href="#" class="footer__link" id="footerWhatsapp" data-cursor="conectar">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> egfconnect · Todos los derechos reservados.</p>
+      <p class="footer__credits">Imágenes de demostración: Unsplash (ver <code>assets/credits.json</code>).</p>
+      <a href="#inicio" class="footer__top" data-cursor="arriba">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       SCRIPTS (locales, sin módulos, con cache-buster)
+       ==================================================================== -->
+  <script src="lib/gsap.min.js?v=20260618"></script>
+  <script src="lib/ScrollTrigger.min.js?v=20260618"></script>
+  <script src="lib/manifest.js?v=20260618"></script>
+  <script src="js/main.js?v=20260618"></script>
+</body>
+</html>
